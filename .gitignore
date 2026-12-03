@@ -32,6 +32,10 @@ test-results/
 playwright-report/
 screenshots/
 .local/
+/run-local.ps1
+/Запустить_сайт.cmd
+/tools/python_entry.py
+/tools/serve-local.mjs
 backend/uploads/
 *.log
 *.pid
