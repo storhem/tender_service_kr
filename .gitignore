@@ -44,6 +44,7 @@ backend/uploads/
 *.bak
 *.sql.gz
 *.docx
+!/docs/Пояснительная записка.docx
 *.pdf
 
 # Editor and OS files
